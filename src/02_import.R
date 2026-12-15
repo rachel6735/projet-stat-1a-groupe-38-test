@@ -1,3 +1,4 @@
+#import donnees brutes 
 library(aws.s3)
 
 bucket_name <- "rachel"
