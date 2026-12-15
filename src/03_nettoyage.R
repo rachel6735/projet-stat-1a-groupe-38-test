@@ -22,4 +22,14 @@ loto |>
     - "devise"
   )
 
-write_csv2(loto)
+write_csv2(loto,"loto.csv")
+
+# Export loto nettoye
+aws.s3::s3write_using(
+  loto,
+  FUN = readr::write_csv2,
+  object = "/work/projet-stat-1a-groupe-38-test/loto.csv",   #my_folder/BPE_ENS.csv
+  bucket = "rachel",
+  opts = list("region" = "")
+)
+
