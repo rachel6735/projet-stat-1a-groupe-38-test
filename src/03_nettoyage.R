@@ -21,3 +21,5 @@ loto |>
     -contains("50"),
     - "devise"
   )
+
+write_csv2(loto)
